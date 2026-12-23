@@ -22,8 +22,8 @@
     <link rel="preload" as="image" href="poster.jpg" media="(min-aspect-ratio: 1/1)" />
     <link rel="preload" as="image" href="poster_m.jpg" media="(max-aspect-ratio: 1/1)" />
     <link rel="preload" as="image" href="kip_run_sheet.webp" />
-    <script type="module" crossorigin src="./assets/index-qwj_9B8y.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Bk-4AFWZ.css">
+    <script type="module" crossorigin src="./assets/index-DEjG-cGP.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-FBZmo25_.css">
   </head>
   <body>
     <canvas id="game" aria-label="Beat The Melt game"></canvas>
@@ -32,7 +32,7 @@
     <div id="hud" class="hidden" aria-live="polite">
       <div class="hud-top">
         <div class="chip time"><b id="clock">LEVEL 1</b></div>
-        <button id="pause-btn" class="chip pause" aria-label="Pause">❚❚</button>
+        <span class="hud-btns"><button id="hud-mute" class="chip pause sound" aria-label="Sound">🔊</button> <button id="pause-btn" class="chip pause" aria-label="Pause">❚❚</button></span>
       </div>
       <div class="hud-row">
         <div class="pill idle"><span class="lbl">Idle</span> <span class="coin-dot"></span> <b id="pocket">0</b></div>
@@ -97,7 +97,7 @@
           <span><kbd>← →</kbd> LANES</span><span><kbd>↑</kbd> JUMP</span><span><kbd>SPACE</kbd> BOOST</span><span><kbd>M</kbd> MUTE</span><span><kbd>P</kbd> PAUSE</span>
         </div>
         <p class="keys-touch">Phone: swipe ← → for lanes, ↑ to jump, double-tap to boost.</p>
-        <button id="music-toggle" class="tbtn">MUSIC ON</button>
+        <button id="music-toggle" class="tbtn">🔊 SOUND ON</button>
         <div class="row3">
           <button id="resume" class="rbtn go">RESUME</button>
           <button id="restart" class="rbtn">RESTART</button>
